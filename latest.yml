@@ -1,7 +1,7 @@
-version: 0.52.3
+version: 0.54.0
 files:
-  - url: HapTune_Studio_Setup_v0.52.3.exe
-    sha512: BTrRw9ELOmGmVLJLt5H1lptWP3X1Bg2cwtffd2ok+/jAbT4b60lVOCQru+PG3q0nrFf0/kls9e59dU1W0TsHJg==
-path: HapTune_Studio_Setup_v0.52.3.exe
-sha512: BTrRw9ELOmGmVLJLt5H1lptWP3X1Bg2cwtffd2ok+/jAbT4b60lVOCQru+PG3q0nrFf0/kls9e59dU1W0TsHJg==
-releaseDate: '2026-11-19T08:18:30.045Z'
+  - url: HapTune_Studio_Setup_v0.54.0.exe
+    sha512: 4TG5yX2c4fmmoYog3ZV4xjbxdW5L3/gYxBA4F+lK3a0MoD3/qh5suMHSbmTrVPwBMWj2u6gmflZbWQa1FmLlXw==
+path: HapTune_Studio_Setup_v0.54.0.exe
+sha512: 4TG5yX2c4fmmoYog3ZV4xjbxdW5L3/gYxBA4F+lK3a0MoD3/qh5suMHSbmTrVPwBMWj2u6gmflZbWQa1FmLlXw==
+releaseDate: '2026-12-04T09:58:49.837Z'
